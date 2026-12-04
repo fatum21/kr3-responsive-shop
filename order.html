@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Оставить заявку на настольную лампу Lumen: выбор модели, контактные данные и комментарий.">
+  <title>Оставить заявку — Lumen</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html">Lumen</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Товар</a></li>
+          <li><a class="site-nav__link site-nav__link--active" href="order.html" aria-current="page">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+          <li><a class="site-nav__link" href="index.html#popular">Популярное</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol class="breadcrumbs__list">
+          <li class="breadcrumbs__item"><a href="index.html">Главная</a></li>
+          <li class="breadcrumbs__item"><span class="breadcrumbs__current" aria-current="page">Заявка</span></li>
+        </ol>
+      </nav>
+
+      <div class="page-head">
+        <h1 class="page-head__title">Оставить заявку</h1>
+        <p class="page-head__text">Выберите модель и оставьте контакты — ответим на вопросы и подтвердим наличие.</p>
+      </div>
+
+      <div class="order-layout">
+        <form class="order-form" action="#" method="post">
+          <div class="order-form__grid">
+            <div class="order-form__field">
+              <label class="order-form__label" for="order-name">Имя <span class="order-form__required">*</span></label>
+              <input class="order-form__input" id="order-name" name="name" type="text" minlength="2" maxlength="50" autocomplete="name" required>
+            </div>
+            <div class="order-form__field">
+              <label class="order-form__label" for="order-email">E-mail <span class="order-form__required">*</span></label>
+              <input class="order-form__input" id="order-email" name="email" type="email" placeholder="name@example.ru" autocomplete="email" required>
+            </div>
+            <div class="order-form__field">
+              <label class="order-form__label" for="order-phone">Телефон <span class="order-form__required">*</span></label>
+              <input class="order-form__input" id="order-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 900 000-00-00" pattern="\+7\s?[0-9]{3}\s?[0-9]{3}-?[0-9]{2}-?[0-9]{2}" title="Формат: +7 900 000-00-00" autocomplete="tel" required>
+            </div>
+            <div class="order-form__field">
+              <label class="order-form__label" for="order-model">Модель <span class="order-form__required">*</span></label>
+              <select class="order-form__select" id="order-model" name="model" required>
+                <option value="">Выберите модель</option>
+                <option value="lumen-one">Lumen One — 3 490 ₽</option>
+                <option value="lumen-arc">Lumen Arc — 5 990 ₽</option>
+                <option value="lumen-mini">Lumen Mini — 2 790 ₽</option>
+                <option value="lumen-classic">Lumen Classic — 4 690 ₽</option>
+              </select>
+            </div>
+            <div class="order-form__field">
+              <label class="order-form__label" for="order-date">Желаемая дата связи</label>
+              <input class="order-form__input" id="order-date" name="contact-date" type="date">
+            </div>
+            <div class="order-form__field order-form__field--full">
+              <label class="order-form__label" for="order-comment">Комментарий</label>
+              <textarea class="order-form__textarea" id="order-comment" name="comment" rows="4" maxlength="300" placeholder="Дополнительная информация"></textarea>
+            </div>
+            <div class="order-form__field order-form__field--full">
+              <label class="order-form__checkbox" for="order-consent">
+                <input id="order-consent" name="consent" type="checkbox" required>
+                <span>Согласен на обработку персональных данных <span class="order-form__required">*</span></span>
+              </label>
+            </div>
+          </div>
+
+          <input type="hidden" name="source" value="order-page">
+          <p class="form-message" role="status" hidden>Заявка отправлена. Мы свяжемся с вами в ближайшее время.</p>
+          <div class="order-form__actions">
+            <button class="button" type="submit">Отправить заявку</button>
+            <button class="button button--secondary" type="reset">Очистить</button>
+          </div>
+          <p class="order-form__note">Поля со звёздочкой обязательны.</p>
+        </form>
+
+        <aside aria-label="Как проходит заказ">
+          <div class="info-panel">
+            <h2 class="info-panel__title">Как проходит заказ</h2>
+            <div class="info-panel__list">
+              <div class="info-panel__row"><span>1. Заявка</span><span class="info-panel__value">1 минута</span></div>
+              <div class="info-panel__row"><span>2. Подтверждение</span><span class="info-panel__value">в течение дня</span></div>
+              <div class="info-panel__row"><span>3. Доставка</span><span class="info-panel__value">1–2 дня</span></div>
+              <div class="info-panel__row"><span>4. Оплата</span><span class="info-panel__value">при получении</span></div>
+            </div>
+            <p class="order-form__note">Если не знаете, какую модель выбрать, укажите это в комментарии — поможем.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h2 class="site-footer__title">Lumen</h2>
+          <p class="site-footer__text">Небольшой каталог настольных ламп для дома и работы. Учебный проект по HTML и CSS.</p>
+        </div>
+        <div>
+          <h2 class="site-footer__title">Разделы</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Главная</a></li>
+            <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-footer__link" href="product.html">Lumen One</a></li>
+            <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="site-footer__title">Контакты</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="mailto:study@example.ru">study@example.ru</a></li>
+            <li><a class="site-footer__link" href="tel:+79000000000">+7 900 000-00-00</a></li>
+            <li><a class="site-footer__link" href="contacts.html">Все контакты</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__bottom">© 2026 Lumen. Учебный проект. Ларионов Роман Алексеевич, ЭФБО-15-25.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

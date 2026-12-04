@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lumen — небольшой каталог настольных ламп для дома и работы. Компактные модели, тёплый свет и понятные характеристики.">
+  <title>Lumen — настольные лампы для дома и работы</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html">Lumen</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Товар</a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+          <li><a class="site-nav__link" href="index.html#popular">Популярное</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Настольные лампы</span>
+          <h1 class="hero__title">Свет, который удобно настроить под себя</h1>
+          <p class="hero__text">
+            Lumen — небольшой каталог настольных ламп для дома и работы.
+            Компактные модели, тёплый свет и понятные характеристики без лишнего выбора.
+          </p>
+          <div class="hero__actions">
+            <a class="button" href="catalog.html">Перейти в каталог</a>
+            <button class="button button--secondary" type="button" data-open-order="order-dialog">Оставить заявку</button>
+          </div>
+        </div>
+
+        <figure class="hero__media">
+          <picture>
+            <source type="image/webp"
+                    srcset="images/lamp-arc-480.webp 480w, images/lamp-arc-640.webp 640w, images/lamp-arc-960.webp 960w"
+                    sizes="(min-width: 900px) 42vw, 90vw">
+            <img src="images/lamp-arc-640.png"
+                 srcset="images/lamp-arc-480.png 480w, images/lamp-arc-640.png 640w, images/lamp-arc-960.png 960w"
+                 sizes="(min-width: 900px) 42vw, 90vw"
+                 alt="Настольная лампа Lumen Arc с изогнутой дугой и круглым абажуром"
+                 width="800" height="500" decoding="async">
+          </picture>
+          <figcaption class="hero__media-caption">Lumen Arc — мягкий свет для вечернего чтения</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="popular" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="popular-title">Популярные модели</h2>
+            <p class="section__text">Три лампы, которые чаще всего выбирают для рабочего стола и спальни.</p>
+          </div>
+          <a class="button button--secondary button--small" href="catalog.html">Все модели</a>
+        </div>
+
+        <div class="product-grid product-grid--featured">
+          <article class="product-card">
+            <span class="product-card__badge">Хит</span>
+            <picture>
+              <source type="image/webp"
+                      srcset="images/lamp-one-480.webp 480w, images/lamp-one-640.webp 640w, images/lamp-one-960.webp 960w"
+                      sizes="(min-width: 1024px) 320px, (min-width: 600px) 45vw, 90vw">
+              <img class="product-card__image" src="images/lamp-one-640.png"
+                   srcset="images/lamp-one-480.png 480w, images/lamp-one-640.png 640w, images/lamp-one-960.png 960w"
+                   sizes="(min-width: 1024px) 320px, (min-width: 600px) 45vw, 90vw"
+                   alt="Настольная лампа Lumen One" width="800" height="500" loading="lazy" decoding="async">
+            </picture>
+            <div class="product-card__content">
+              <h3 class="product-card__title"><a href="product.html">Lumen One</a></h3>
+              <p class="product-card__text">Компактная лампа с направленным светом для рабочего стола.</p>
+              <div class="product-card__meta">
+                <p class="product-card__price">3 490 ₽</p>
+                <a class="button button--secondary button--small" href="product.html">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-card__badge product-card__badge--accent">Новинка</span>
+            <picture>
+              <source type="image/webp"
+                      srcset="images/lamp-arc-480.webp 480w, images/lamp-arc-640.webp 640w, images/lamp-arc-960.webp 960w"
+                      sizes="(min-width: 1024px) 320px, (min-width: 600px) 45vw, 90vw">
+              <img class="product-card__image" src="images/lamp-arc-640.png"
+                   srcset="images/lamp-arc-480.png 480w, images/lamp-arc-640.png 640w, images/lamp-arc-960.png 960w"
+                   sizes="(min-width: 1024px) 320px, (min-width: 600px) 45vw, 90vw"
+                   alt="Настольная лампа Lumen Arc" width="800" height="500" loading="lazy" decoding="async">
+            </picture>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Lumen Arc</h3>
+              <p class="product-card__text">Модель с изогнутой дугой и круглым абажуром для мягкого света.</p>
+              <div class="product-card__meta">
+                <p class="product-card__price">5 990 ₽</p>
+                <a class="button button--secondary button--small" href="order.html">Уточнить</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <picture>
+              <source type="image/webp"
+                      srcset="images/lamp-mini-480.webp 480w, images/lamp-mini-640.webp 640w, images/lamp-mini-960.webp 960w"
+                      sizes="(min-width: 1024px) 320px, (min-width: 600px) 45vw, 90vw">
+              <img class="product-card__image" src="images/lamp-mini-640.png"
+                   srcset="images/lamp-mini-480.png 480w, images/lamp-mini-640.png 640w, images/lamp-mini-960.png 960w"
+                   sizes="(min-width: 1024px) 320px, (min-width: 600px) 45vw, 90vw"
+                   alt="Настольная лампа Lumen Mini" width="800" height="500" loading="lazy" decoding="async">
+            </picture>
+            <div class="product-card__content">
+              <h3 class="product-card__title">Lumen Mini</h3>
+              <p class="product-card__text">Миниатюрная лампа для прикроватной тумбы или небольшого стола.</p>
+              <div class="product-card__meta">
+                <p class="product-card__price">2 790 ₽</p>
+                <a class="button button--secondary button--small" href="order.html">Уточнить</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="advantages-title">Почему Lumen</h2>
+            <p class="section__text">Простой дизайн, понятные характеристики и несколько базовых моделей.</p>
+          </div>
+        </div>
+
+        <div class="advantage-grid">
+          <article class="advantage">
+            <h3 class="advantage__title">Тёплый свет</h3>
+            <p class="advantage__text">Лампы с мягким светом 3000 K подходят для работы и вечернего чтения.</p>
+          </article>
+          <article class="advantage">
+            <h3 class="advantage__title">Компактные размеры</h3>
+            <p class="advantage__text">Модели занимают немного места на столе и легко перемещаются по дому.</p>
+          </article>
+          <article class="advantage">
+            <h3 class="advantage__title">Понятный выбор</h3>
+            <p class="advantage__text">Четыре модели с разными абажурами — без десятков лишних параметров.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h2 class="site-footer__title">Lumen</h2>
+          <p class="site-footer__text">Небольшой каталог настольных ламп для дома и работы. Учебный проект по HTML и CSS.</p>
+        </div>
+        <div>
+          <h2 class="site-footer__title">Разделы</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-footer__link" href="product.html">Lumen One</a></li>
+            <li><a class="site-footer__link" href="order.html">Оставить заявку</a></li>
+            <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="site-footer__title">Контакты</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="mailto:study@example.ru">study@example.ru</a></li>
+            <li><a class="site-footer__link" href="tel:+79000000000">+7 900 000-00-00</a></li>
+            <li><a class="site-footer__link" href="contacts.html">Все контакты</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__bottom">© 2026 Lumen. Учебный проект. Ларионов Роман Алексеевич, ЭФБО-15-25.</p>
+    </div>
+  </footer>
+
+  <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-dialog-title" aria-describedby="order-dialog-text">
+    <button class="order-dialog__close" type="button" data-close-order aria-label="Закрыть окно">&times;</button>
+    <h2 class="order-dialog__title" id="order-dialog-title">Заявка на лампу</h2>
+    <p class="order-dialog__text" id="order-dialog-text">Оставьте контакты — поможем выбрать модель и ответим на вопросы.</p>
+
+    <form class="order-form" action="#" method="post">
+      <div class="order-form__grid">
+        <div class="order-form__field">
+          <label class="order-form__label" for="dialog-name">Имя <span class="order-form__required">*</span></label>
+          <input class="order-form__input" id="dialog-name" name="name" type="text" minlength="2" maxlength="50" autocomplete="name" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="dialog-email">E-mail <span class="order-form__required">*</span></label>
+          <input class="order-form__input" id="dialog-email" name="email" type="email" placeholder="name@example.ru" autocomplete="email" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="dialog-phone">Телефон <span class="order-form__required">*</span></label>
+          <input class="order-form__input" id="dialog-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 900 000-00-00" pattern="\+7\s?[0-9]{3}\s?[0-9]{3}-?[0-9]{2}-?[0-9]{2}" title="Формат: +7 900 000-00-00" autocomplete="tel" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="dialog-model">Модель <span class="order-form__required">*</span></label>
+          <select class="order-form__select" id="dialog-model" name="model" required>
+            <option value="">Выберите модель</option>
+            <option value="lumen-one">Lumen One</option>
+            <option value="lumen-arc">Lumen Arc</option>
+            <option value="lumen-mini">Lumen Mini</option>
+            <option value="lumen-classic">Lumen Classic</option>
+          </select>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="dialog-date">Желаемая дата связи</label>
+          <input class="order-form__input" id="dialog-date" name="contact-date" type="date">
+        </div>
+        <div class="order-form__field order-form__field--full">
+          <label class="order-form__label" for="dialog-comment">Комментарий</label>
+          <textarea class="order-form__textarea" id="dialog-comment" name="comment" rows="3" maxlength="300" placeholder="Дополнительная информация"></textarea>
+        </div>
+        <div class="order-form__field order-form__field--full">
+          <label class="order-form__checkbox" for="dialog-consent">
+            <input id="dialog-consent" name="consent" type="checkbox" required>
+            <span>Согласен на обработку персональных данных <span class="order-form__required">*</span></span>
+          </label>
+        </div>
+      </div>
+
+      <input type="hidden" name="source" value="index-modal">
+      <p class="form-message" role="status" hidden>Заявка отправлена. Мы свяжемся с вами в ближайшее время.</p>
+      <div class="order-form__actions">
+        <button class="button" type="submit">Отправить</button>
+        <button class="button button--secondary" type="button" data-close-order>Закрыть</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
