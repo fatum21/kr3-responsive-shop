@@ -15,8 +15,7 @@ Bootstrap и другие CSS-фреймворки не используются
 - **GitHub Pages:** https://fatum21.github.io/kr3-responsive-shop/
 - **Репозиторий:** https://github.com/fatum21/kr3-responsive-shop
 
-> Ссылка на GitHub Pages начнёт открываться после включения Pages в настройках
-> репозитория (ветка `main`, папка `/`).
+> Проект опубликован через GitHub Pages: ветка `main`, папка `/`.
 
 ## Краткое описание проекта
 
